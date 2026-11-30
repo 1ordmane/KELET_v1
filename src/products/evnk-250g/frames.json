@@ -1,0 +1,476 @@
+{
+ "width": 2400,
+ "height": 1350,
+ "generated": "2026-11-29T16:26:18.216Z",
+ "source": "демо-модель по рис. 1 паспорта",
+ "frames": [
+  {
+   "id": "overview",
+   "src": "assets/frames/overview.webp",
+   "box": {
+    "left": 0.2822,
+    "right": 0.7031,
+    "top": 0.1374,
+    "bottom": 0.9305
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": 0.35496,
+     "y": 0.40646,
+     "occluded": false
+    },
+    "control-panel": {
+     "x": 0.57145,
+     "y": 0.36564,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.46664,
+     "y": 0.23289,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.38823,
+     "y": 0.27723,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.49709,
+     "y": 0.60115,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": 0.35333,
+     "y": 0.34216,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.37658,
+     "y": 0.72411,
+     "occluded": false
+    },
+    "side-panel": {
+     "x": 0.57725,
+     "y": 0.27081,
+     "occluded": true
+    }
+   }
+  },
+  {
+   "id": "ten-blocks",
+   "src": "assets/frames/ten-blocks.webp",
+   "box": {
+    "left": 0.291,
+    "right": 0.8788,
+    "top": 0.0324,
+    "bottom": 1.5438
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": 0.53522,
+     "y": 0.37566,
+     "occluded": false
+    },
+    "control-panel": {
+     "x": 0.84504,
+     "y": 0.26829,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.54907,
+     "y": 0.13071,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.52964,
+     "y": 0.12578,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.81887,
+     "y": 0.73264,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": 0.49224,
+     "y": 0.25321,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.59153,
+     "y": 1.12563,
+     "occluded": false
+    },
+    "side-panel": {
+     "x": 0.60507,
+     "y": 0.27385,
+     "occluded": true
+    }
+   }
+  },
+  {
+   "id": "control-panel",
+   "src": "assets/frames/control-panel.webp",
+   "box": {
+    "left": -0.018,
+    "right": 0.8622,
+    "top": 0.1992,
+    "bottom": 1.6077
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": 0.09564,
+     "y": 0.47067,
+     "occluded": true
+    },
+    "control-panel": {
+     "x": 0.46654,
+     "y": 0.4675,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.42592,
+     "y": 0.27155,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.20687,
+     "y": 0.27024,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.25625,
+     "y": 0.93278,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": 0.13262,
+     "y": 0.36999,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.09812,
+     "y": 1.10616,
+     "occluded": true
+    },
+    "side-panel": {
+     "x": 0.70497,
+     "y": 0.43853,
+     "occluded": true
+    }
+   }
+  },
+  {
+   "id": "safety-group",
+   "src": "assets/frames/safety-group.webp",
+   "box": {
+    "left": -1.5589,
+    "right": 1.7884,
+    "top": 0.0747,
+    "bottom": 6.7722
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": -0.24445,
+     "y": 1.81888,
+     "occluded": true
+    },
+    "control-panel": {
+     "x": 1.1035,
+     "y": 1.7762,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.51701,
+     "y": 0.53449,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.02026,
+     "y": 0.97487,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.56632,
+     "y": 3.00418,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": -0.19201,
+     "y": 1.34036,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.01921,
+     "y": 2.79704,
+     "occluded": true
+    },
+    "side-panel": {
+     "x": 0.91065,
+     "y": 0.52972,
+     "occluded": true
+    }
+   }
+  },
+  {
+   "id": "flanges",
+   "src": "assets/frames/flanges.webp",
+   "box": {
+    "left": 0.1713,
+    "right": 1.5572,
+    "top": -0.156,
+    "bottom": 2.3988
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": 0.47089,
+     "y": 1.10371,
+     "occluded": false
+    },
+    "control-panel": {
+     "x": 1.23169,
+     "y": 0.86151,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.7645,
+     "y": 0.23826,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.57537,
+     "y": 0.56707,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.94193,
+     "y": 1.61467,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": 0.45336,
+     "y": 0.82771,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.52337,
+     "y": 1.76869,
+     "occluded": false
+    },
+    "side-panel": {
+     "x": 0.95345,
+     "y": 0.19833,
+     "occluded": true
+    }
+   }
+  },
+  {
+   "id": "cabinet",
+   "src": "assets/frames/cabinet.webp",
+   "box": {
+    "left": 0.1697,
+    "right": 0.793,
+    "top": 0.0068,
+    "bottom": 1.091
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": 0.20149,
+     "y": 0.24869,
+     "occluded": true
+    },
+    "control-panel": {
+     "x": 0.51279,
+     "y": 0.21406,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.44848,
+     "y": 0.10867,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.28372,
+     "y": 0.09541,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.35785,
+     "y": 0.5672,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": 0.22384,
+     "y": 0.17507,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.20774,
+     "y": 0.75477,
+     "occluded": true
+    },
+    "side-panel": {
+     "x": 0.66237,
+     "y": 0.25222,
+     "occluded": true
+    }
+   }
+  },
+  {
+   "id": "heat-exchanger",
+   "src": "assets/frames/heat-exchanger.webp",
+   "box": {
+    "left": 0.2619,
+    "right": 0.9618,
+    "top": -0.0055,
+    "bottom": 1.7262
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": 0.537,
+     "y": 0.41013,
+     "occluded": false
+    },
+    "control-panel": {
+     "x": 0.91237,
+     "y": 0.25567,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.57753,
+     "y": 0.08417,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.54137,
+     "y": 0.104,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.86637,
+     "y": 0.80465,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": 0.49208,
+     "y": 0.26057,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.59589,
+     "y": 1.23849,
+     "occluded": false
+    },
+    "side-panel": {
+     "x": 0.64933,
+     "y": 0.22119,
+     "occluded": true
+    }
+   }
+  },
+  {
+   "id": "frame",
+   "src": "assets/frames/frame.webp",
+   "box": {
+    "left": 0.3396,
+    "right": 0.8947,
+    "top": -0.2235,
+    "bottom": 1.1259
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": 0.54686,
+     "y": 0.10764,
+     "occluded": false
+    },
+    "control-panel": {
+     "x": 0.84293,
+     "y": 0.05072,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.57698,
+     "y": -0.06471,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.54924,
+     "y": -0.09696,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.80346,
+     "y": 0.45067,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": 0.51239,
+     "y": 0.00679,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.59254,
+     "y": 0.77073,
+     "occluded": false
+    },
+    "side-panel": {
+     "x": 0.6381,
+     "y": 0.0963,
+     "occluded": true
+    }
+   }
+  },
+  {
+   "id": "side-panel",
+   "src": "assets/frames/side-panel.webp",
+   "box": {
+    "left": 0.0431,
+    "right": 0.5517,
+    "top": 0.0404,
+    "bottom": 0.95
+   },
+   "anchors": {
+    "ten-blocks": {
+     "x": 0.18447,
+     "y": 0.19728,
+     "occluded": true
+    },
+    "control-panel": {
+     "x": 0.19864,
+     "y": 0.23627,
+     "occluded": false
+    },
+    "safety-group": {
+     "x": 0.35049,
+     "y": 0.11088,
+     "occluded": false
+    },
+    "flanges": {
+     "x": 0.23576,
+     "y": 0.09397,
+     "occluded": false
+    },
+    "cabinet": {
+     "x": 0.14291,
+     "y": 0.45132,
+     "occluded": false
+    },
+    "heat-exchanger": {
+     "x": 0.21391,
+     "y": 0.14516,
+     "occluded": true
+    },
+    "frame": {
+     "x": 0.17416,
+     "y": 0.53205,
+     "occluded": true
+    },
+    "side-panel": {
+     "x": 0.51961,
+     "y": 0.2731,
+     "occluded": false
+    }
+   }
+  }
+ ]
+}

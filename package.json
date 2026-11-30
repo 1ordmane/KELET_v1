@@ -1,0 +1,23 @@
+{
+  "name": "kelet-3d-product",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "KELET — прототип 3D-страницы товара ЭВН-К-250Г (фаза 2: 3D-сцена и аннотации)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "frames": "node tools/render-frames.mjs",
+    "standalone": "vite build -c vite.standalone.config.ts"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.0"
+  }
+}
